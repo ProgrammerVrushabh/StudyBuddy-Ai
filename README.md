@@ -38,25 +38,6 @@ StudyBuddy AI gives every student free, on-demand access to a personal tutor tha
 | Interface | Botpress Webchat (embeddable, shareable link) |
 | Analytics (planned) | Python (pandas, matplotlib) for progress tracking dashboard |
 
-## Repository Structure
-
-```
-studybuddy-ai/
-├── README.md                  # This file
-├── docs/
-│   └── StudyBuddy_AI_Capstone.pdf   # Full capstone submission document
-├── knowledge-base/
-│   └── topics.csv              # Seed knowledge base entries (subject, topic, explanation, resources)
-├── bot-config/
-│   └── studybuddy-export.json  # Botpress bot export / flow configuration
-└── screenshots/
-    ├── welcome.png
-    ├── doubt-solving.png
-    ├── quiz.png
-    └── resource-recommendation.png
-```
-
-> Note: Update this structure to match what you actually upload — at minimum include your Botpress export/config and the knowledge base content as proof of source work.
 
 ## Features Demonstrated
 
